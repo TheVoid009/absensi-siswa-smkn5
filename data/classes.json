@@ -1,0 +1,50 @@
+[
+  {
+    "id": "XI-PF",
+    "name": "XI PF",
+    "waliId": "wali-01",
+    "studentCount": 27
+  },
+  {
+    "id": "XI-RPL-1",
+    "name": "XI RPL 1",
+    "waliId": "wali-02",
+    "studentCount": 32
+  },
+  {
+    "id": "XI-RPL-2",
+    "name": "XI RPL 2",
+    "waliId": "wali-03",
+    "studentCount": 33
+  },
+  {
+    "id": "XI-RPL-3",
+    "name": "XI RPL 3",
+    "waliId": "wali-04",
+    "studentCount": 32
+  },
+  {
+    "id": "XI-TJAT",
+    "name": "XI TJAT",
+    "waliId": "wali-05",
+    "studentCount": 23
+  },
+  {
+    "id": "XI-TKJ-1",
+    "name": "XI TKJ 1",
+    "waliId": "wali-06",
+    "studentCount": 28
+  },
+  {
+    "id": "XI-TKJ-2",
+    "name": "XI TKJ 2",
+    "waliId": "wali-07",
+    "studentCount": 26
+  },
+  {
+    "id": "XI-TKJ-3",
+    "name": "XI TKJ 3",
+    "waliId": "wali-08",
+    "studentCount": 24
+  }
+]

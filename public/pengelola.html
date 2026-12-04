@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Absensi | SMKN 5 Telkom Banda Aceh</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body data-portal="pengelola">
+  <main id="app" class="app-shell">
+    <section id="loginView" class="login-wrap">
+      <div class="login-card">
+        <p class="eyebrow">SMKN 5 TELKOM BANDA ACEH</p>
+        <h1 id="loginTitle">Login Pengelola</h1>
+        <form id="loginForm">
+          <label>Username<input id="username" autocomplete="username" required placeholder="Username"></label>
+          <label>Password<input id="password" type="password" autocomplete="current-password" required placeholder="Password"></label>
+          <button class="primary-btn" type="submit">Masuk ke akun</button>
+          <p id="loginError" class="error-text"></p>
+        </form>
+        <div class="login-switch"><a href="/">Login User</a></div>
+      </div>
+    </section>
+    <section id="dashboardView" class="dashboard hidden">
+      <aside class="sidebar">
+        <div class="brand"><div class="brand-mark"></div><div><b>SMKN 5 TELKOM</b><small>Banda Aceh</small></div></div>
+        <nav id="navigation"></nav>
+        <button id="logoutBtn" class="logout-btn">Keluar</button>
+      </aside>
+      <section class="main-panel">
+        <header class="topbar"><div><p class="eyebrow">SISTEM INFORMASI SEKOLAH</p><h1 id="pageTitle">Dashboard</h1></div><div class="user-chip"><div id="avatar" class="avatar">U</div><div><b id="userName">Pengguna</b><small id="userRole">Role</small></div></div></header>
+        <div id="content" class="content"></div>
+      </section>
+    </section>
+  </main>
+  <script src="/js/app.js"></script>
+</body></html>
